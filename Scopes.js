@@ -50,8 +50,65 @@ const user = {
     }
 }        // here the message modifies according to the username in the object context. If we change the username, the message will change accordingly.
 
-user.sayHello() // this will print "John Welcome to the world of Javascript"
+/* user.sayHello() // this will print "John Welcome to the world of Javascript"
+user.username = "Azaan Khan"
+user.sayHello() */
 
 
 
-// let us start understanding arrow functions 
+// let us start understanding arrow functions and this
+//console.log(this)    // using this global scope gives empty object
+
+//lets see what it prints when we use this in a function
+function greet(){
+    let username = "Azaan Khan"
+    console.log(this)    // using this in a function gives the global object
+}
+//greet() // this will print the global object
+
+//also let us see what we get on using this.username in a function
+
+function greet2(){
+    let username = "Azaan Khan"
+    console.log(this.username)    // using this in a function gives the global object
+}
+//greet2() // this will print undefined because this.username is not defined in the global object
+
+//now let's see what we get on using this in an arrow function
+
+const greet3 = () => {
+    let username = "Azaan Khan"
+    console.log(this)    // using this in an arrow function gives the global object
+}
+//greet3() // this will print the global object
+
+//also let us see what we get on using this.username in an arrow function   
+const greet4 = () => {
+    let username = "Azaan Khan"
+    console.log(this.username)    // using this in an arrow function gives the global object
+}
+//greet4() // this will print undefined because this.username is not defined in the global object
+// **************************************************************************//
+
+
+// now lets learn purely about arrow functions, we can hold it in variable aswell
+
+
+const add = (a, b) => {
+    return a + b
+} // this is a arrow function which takes two parameters and returns their sum
+
+console.log(add(5, 10)) // this will print 15
+
+// we can also write the above function in a shorter way usually for single line functions, we can omit the return statement and the curly braces
+// we also dont need parenthesis for single parameter functions, but we need to use parenthesis for multiple parameter functions
+
+//this is called implicit return.
+const add2 = (a, b) => a + b // this is a arrow function which takes two parameters and returns their sum
+
+console.log(add2(5, 10)) // this will print 15
+
+// if we want to return an object from an arrow function, we need to wrap the object in parenthesis otherwise it will give an error because it will be treated as a block of code instead of an object
+
+const getUser = () => ({username: 'Azaan Khan', age: 20}) // this is a arrow function which returns an object
+console.log(getUser()) // this will print {username: 'Azaan Khan', age: 20}
