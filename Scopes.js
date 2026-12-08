@@ -37,3 +37,21 @@ function addtwo(num){
 addthree = function(num){
     return num + 3
 }                           //this is a function expression, and it is not hoisted. So if we try to call it before it is declared, it will give an error.
+
+
+//let's undestand arrow functions 
+// suppose we have an object in which the usename can change 
+//we can use this this keyword to refer theusername in current object context
+
+const user = {
+    username: 'John',
+    sayHello: function(){
+        console.log(`${this.username}`, 'Welcome to the world of Javascript')
+    }
+}        // here the message modifies according to the username in the object context. If we change the username, the message will change accordingly.
+
+user.sayHello() // this will print "John Welcome to the world of Javascript"
+
+
+
+// let us start understanding arrow functions 
