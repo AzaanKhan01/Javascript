@@ -106,11 +106,21 @@ console.log(add(5, 10)) // this will print 15
 //this is called implicit return.
 const add2 = (a, b) => a + b // this is a arrow function which takes two parameters and returns their sum
 
-console.log(add2(5, 10)) // this will print 15
+//console.log(add2(5, 10)) // this will print 15
 
 // if we want to return an object from an arrow function, we need to wrap the object in parenthesis otherwise it will give an error because it will be treated as a block of code instead of an object
 
 const getUser = () => ({username: 'Azaan Khan', age: 20}) // this is a arrow function which returns an object
-console.log(getUser()) // this will print {username: 'Azaan Khan', age: 20}
+//console.log(getUser()); // this will print {username: 'Azaan Khan', age: 20}
 
+
+//****************************************************************************
 // Objects are always returned in parenthesis in arrow functions, otherwise it will be treated as a block of code instead of an object.
+
+// IIFE(Immediately Invoked Function Expression) is a function that is executed immediately after it is defined. It is a design pattern which is also known as a Self-Executing Anonymous Function and contains two major parts. The first is the anonymous function with lexical scope enclosed within the Grouping Operator (). This prevents accessing variables within the IIFE idiom as well as polluting the global scope. The second part creates the immediately invoked function expression () through which the JavaScript engine will directly interpret the function.
+
+// IIFE is a design pattern which is also known as a Self-Executing Anonymous Function and contains two major parts. The first is the anonymous function with lexical scope enclosed within the Grouping Operator (). This prevents accessing variables within the IIFE idiom as well as polluting the global scope. The second part creates the immediately invoked function expression () through which the JavaScript engine will directly interpret the function.
+
+(function name(){
+    console.log(`This is an IIFE function`);     // this will print 'This is an IIFE function'
+})()                                            //this is an IIFE function which is executed immediately after it is defined
