@@ -112,3 +112,5 @@ console.log(add2(5, 10)) // this will print 15
 
 const getUser = () => ({username: 'Azaan Khan', age: 20}) // this is a arrow function which returns an object
 console.log(getUser()) // this will print {username: 'Azaan Khan', age: 20}
+
+// Objects are always returned in parenthesis in arrow functions, otherwise it will be treated as a block of code instead of an object.
