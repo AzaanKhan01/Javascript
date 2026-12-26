@@ -124,3 +124,8 @@ const getUser = () => ({username: 'Azaan Khan', age: 20}) // this is a arrow fun
 (function name(){
     console.log(`This is an IIFE function`);     // this will print 'This is an IIFE function'
 })()                                            //this is an IIFE function which is executed immediately after it is defined
+
+// if we wanna pass parameters to an IIFE function, we can do it like this
+(function name(username){
+    console.log(`This is an IIFE function and the username is ${username}`);     // this will print 'This is an IIFE function and the username is Azaan Khan'
+})('Azaan Khan')                                            //this is an IIFE function which is executed immediately after it is defined and passed a parameter
